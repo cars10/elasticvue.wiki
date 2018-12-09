@@ -1,3 +1,10 @@
+The primary reason for me to write elasticvue is that i wanted an easy way to browse the data in my elasticsearch cluster. I wanted a simple table view that features filter, pagination and sorting just like you can view your data in other databases (for example mysql-workbench or sequelpro for mysql/mariadb).
+
+Many frontends for elasticsearch do not offer a way to show your data in a table (for example cerebro) or they are more complicated to use (like kibana).
+
+Elasticvue tries to fill that gap by beeing more "document oriented" or "data oriented" instead of "cluster oriented" like other tools.
+
+
 This is a list of some similar tools with some pros and cons to compare them to elasticvue. Please open an issue if you think an important tool or point is missing (or wrong).
 
 ## [elasticsearch-head](https://github.com/mobz/elasticsearch-head)

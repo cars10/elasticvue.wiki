@@ -1,1 +1,1 @@
-See [Screenshots](https://elasticvue.com/#screenshots)
+See [Features](https://elasticvue.com/features) on elasticvue.com

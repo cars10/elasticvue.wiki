@@ -24,8 +24,20 @@ yarn build_browser_extensions
 
 This will create create a zip file in `./artifacts`, for example `elasticvue-0.30.1-chrome.zip`. You can directly install this file in chrome/edge (2020).
 
-If you need the firefox extension you have to install [web-ext](https://extensionworkshop.com/documentation/develop/getting-started-with-web-ext) before running the above task, if `web-ext` is installed it will also create a file called `elasticvue-0.30.1.zip` that you can install in firefox. 
+If you need the firefox extension you have to install [web-ext](https://extensionworkshop.com/documentation/develop/getting-started-with-web-ext) before running the above task. If `web-ext` is installed it will also create a file called `elasticvue-0.30.1.zip` that you can install in firefox. 
 
 ## Docker image
 
+You can directly use the included `Dockerfile` to build the docker image:
+
+```bash
+# building
+docker build -t elasticvue .
+
+# running
+docker run -p 8080:8080 elasticvue
+```
+
 ## Web version (for self hosting)
+
+# TODO

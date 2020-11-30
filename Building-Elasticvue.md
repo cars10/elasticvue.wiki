@@ -40,4 +40,8 @@ docker run -p 8080:8080 elasticvue
 
 ## Web version (for self hosting)
 
-# TODO
+You can check the `Dockerfile` to see how you can host elasticvue. But to build the `dist` folder simply run:
+
+```bash
+yarn build
+```

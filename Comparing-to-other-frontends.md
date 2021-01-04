@@ -7,7 +7,7 @@ Elasticvue tries to fill that gap by beeing more "document oriented" or "data or
 
 This is a list of some similar tools with some pros and cons to compare them to elasticvue. Please open an issue if you think an important tool or point is missing/wrong.
 
-**I really do not want to denigrate any of the tools mentioned here. This page only exists to help uses chose the tool that they need. Please contact me if you think that something is not right.**
+**I really do not want to denigrate any of the tools mentioned here. This page only exists to help users chose the tool that they need. Please contact me if you think that something is not right.**
 
 ## [elasticsearch-head](https://github.com/mobz/elasticsearch-head)
 

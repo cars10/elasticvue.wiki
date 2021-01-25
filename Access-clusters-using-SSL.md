@@ -1,4 +1,4 @@
-**It is completely possible to use elasticvue with a cluster that user SSL.**
+**It is completely possible to use elasticvue with a cluster that uses SSL, even if you use an untrusted certificate.**
 
 
 ## Option 1

@@ -3,11 +3,11 @@
 
 ## Option 1
 
-Simply add the servers certificate to your browsers/os certificate store.
+Use a trusted certificate authority (like letsencrypt) so your browser will accept the certificate automatically.
 
 ## Option 2
 
-Use a trusted certificate authority (like letsencrypt) so your browser will accept the certificate automatically.
+Simply add the servers certificate to your browsers/os certificate store.
 
 ## Option 3 (temporarily accepting the certificate)
 

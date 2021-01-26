@@ -7,7 +7,7 @@ Use a trusted certificate authority (like letsencrypt) so your browser will acce
 
 ## Option 2
 
-Simply add the servers certificate to your browsers/os certificate store.
+Add the servers certificate to your browsers/os certificate store.
 
 ## Option 3 (temporarily accepting the certificate)
 

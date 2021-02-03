@@ -1,5 +1,7 @@
 **It is completely possible to use elasticvue with a cluster that uses SSL, as long as your browser trusts your certificate.**
 
+To test if your browser accepts the certificate simply open the url to your cluster in your browser. If you see a certificate warning you will not be able to connect in elasticvue.
+
 
 ## Option 1
 

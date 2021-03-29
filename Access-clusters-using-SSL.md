@@ -11,9 +11,21 @@ Use a trusted certificate authority (like letsencrypt) for your cluster. This wa
 
 Manually add the servers certificate to your browsers certificate store.
 
+## Option 3
+
+Use a local proxy server like [simprox](https://github.com/cars10/simprox) to bypass browser restrictions:
+Start the proxy:
+
+```bash
+simprox -h 127.0.0.1:7000 -t https://your.cluster.com --skip-ssl-verify
+```
+
+Then connect to `http://localhost:7000` (**http, not https!**) in elasticvue. You still have to set username/password in elasticvue if your cluster uses authorization.
+
+
 ## Option 3 (temporarily accepting the certificate)
 
-1. When you try to connect your (untrusted) SSL cluster in elasticvue it will show a red error message. This message includes a link to your cluster
+1. When you try to connect your (untrusted) SSL cluster in elasticvue it will show a red error message. This message includes a link to your cluster.
 2. Click on that link (or open the URL to your cluster manually in your browser)
 3. Your browser will warn you about your untrusted certificate. Trust the certificate (you may have to accept some warnings)
 4. Go back to elasticvue and test the connection again. You should be able to connect. 

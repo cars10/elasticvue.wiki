@@ -5,11 +5,16 @@ To test if your browser accepts the certificate simply open the url to your clus
 
 ## Option 1
 
-Use a trusted certificate authority (like letsencrypt) for your cluster. This way your browser will accept the certificate automatically.
+Use a trusted certificate authority (like letsencrypt) to generate certificates for your cluster. This way your browser will accept the certificate automatically. This is mostly suited for production environments.
 
 ## Option 2
 
-Manually add the servers certificate to your browsers certificate store.
+Manually import the servers CA to your browsers certificate store. The workflow might be different per browser or operating system, but for linux you can do the following:
+
+Chrome: Settings / Security and Privacy / Security / Manage certificates / Authorities Tab / Import / Select your CA / Check "Trust this CA to identify websites."    
+Firefox: Settings / Privacy & Security / Certificates / View Certificates... / Authorities Tab / Import... / Select your CA / Check "Trust this CA to identify websites."
+
+For **elasticsearch 8** import the file `path-to-your-elasticsearch/config/certs/http_ca.crt`
 
 ## Option 3 (temporarily accepting the certificate)
 

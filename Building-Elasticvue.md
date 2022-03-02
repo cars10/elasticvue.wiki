@@ -38,6 +38,31 @@ docker build -t elasticvue .
 docker run -p 8080:8080 elasticvue
 ```
 
+### ARM
+
+To build the arm images we can use `buildx`.
+
+1. Install qemu (for arch: `pacman -S qemu-arch-extra`)
+2. Create your buildx builder
+
+```bash
+docker buildx create --name mybuilder
+docker buildx use mybuilder
+docker buildx inspect --bootstrap
+```
+
+3. Install qemu emulators
+
+```bash
+docker run -it --rm --privileged tonistiigi/binfmt --install all
+```
+
+4. Build
+
+```bash
+docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7 -t elasticvue .
+```
+
 ## Web version (for self hosting)
 
 You can check the `Dockerfile` to see how you can host elasticvue. But to build the `dist` folder simply run:

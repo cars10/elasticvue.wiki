@@ -38,9 +38,9 @@ docker build -t elasticvue .
 docker run -p 8080:8080 elasticvue
 ```
 
-### ARM
+### Cross compile to ARM
 
-To build the arm images we can use `buildx`.
+To build the arm images while on amd64 we can use `buildx`.
 
 1. Install qemu (for arch: `pacman -S qemu-arch-extra`)
 2. Create your buildx builder

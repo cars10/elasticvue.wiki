@@ -12,4 +12,4 @@
 
 ## Is there a read-only mode?
 
-No. Login with a user that only has `read` rights to your cluster, for example by using the built-in `viewer` role. [Docs](https://www.elastic.co/guide/en/elasticsearch/reference/current/built-in-roles.html)
+No. Login with a user that only has `read` rights, for example by using the built-in `viewer` role. [Docs](https://www.elastic.co/guide/en/elasticsearch/reference/current/built-in-roles.html)

@@ -1,5 +1,7 @@
 Welcome to the elasticvue wiki!
 
+[Elasticsearch 8](https://github.com/cars10/elasticvue/wiki/Elasticsearch-8)
+
 [FAQ](https://github.com/cars10/elasticvue/wiki/FAQ)
 
 * [Access clusters using SSL](https://github.com/cars10/elasticvue/wiki/Access-clusters-using-SSL)

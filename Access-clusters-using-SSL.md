@@ -14,7 +14,7 @@ Manually import the servers CA to your browsers certificate store. The workflow 
 Chrome: Settings / Security and Privacy / Security / Manage certificates / Authorities Tab / Import / Select your CA / Check "Trust this CA to identify websites."    
 Firefox: Settings / Privacy & Security / Certificates / View Certificates... / Authorities Tab / Import... / Select your CA / Check "Trust this CA to identify websites."
 
-For **elasticsearch 8** import the file `path-to-your-elasticsearch/config/certs/http_ca.crt`
+For **elasticsearch 8** import the file `elasticsearch/config/certs/http_ca.crt`
 
 ## Option 3 (temporarily accepting the certificate)
 

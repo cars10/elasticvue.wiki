@@ -38,7 +38,7 @@ docker build -t elasticvue .
 docker run -p 8080:8080 elasticvue
 ```
 
-### Cross compile to ARM
+### Cross compile docker multiarch image
 
 To build the arm images while on amd64 we can use `buildx`.
 
@@ -70,3 +70,10 @@ You can check the `Dockerfile` to see how you can host elasticvue. But to build 
 ```bash
 yarn build
 ```
+
+## Desktop app (beta)
+
+Elasticvue uses [tauri](https://tauri.studio/) to create the desktop application.
+
+1. [Setup tauri](https://tauri.studio/v1/guides/getting-started/prerequisites)
+2. Build for prod `yarn tauri build`

@@ -15,6 +15,11 @@ You **can** no longer simply connect to a cluster by entering `http://localhost:
 ### 1. Credentials
 
 Elastisearch 8 will generate a password when you start the cluster for the first time. Check the logs and **save the password**. Use the provided password for the `elastic` user.
+You can change the password if needed:
+
+```
+bin/elasticsearch-reset-password -u elastic -i
+```
 
 ### 2. SSL Certificate
 

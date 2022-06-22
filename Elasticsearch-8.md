@@ -1,4 +1,4 @@
-You can use elasticvue to connect to an elasticsearch 8 cluster. The following defaults are changed in elasticsearch 8:
+You **can** use elasticvue to connect to an elasticsearch 8 cluster. The following defaults are changed in elasticsearch 8:
 
 * Elasticsearch 8 configures credentials by default, you can no longer access the cluster without logging in
 * Elasticsearch 8 uses ssl by default, make sure that your browser trusts the certificate

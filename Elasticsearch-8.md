@@ -5,7 +5,7 @@ You **can** use elasticvue to connect to an elasticsearch 8 cluster. The followi
 
 ## What this means
 
-You **can** no longer simply connect to a cluster by entering `http://localhost:9200` and clicking "connect".
+You can no longer simply connect to a cluster by entering `http://localhost:9200` and clicking "connect".
 
 ## What you have to do
 

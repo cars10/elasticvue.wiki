@@ -1,3 +1,17 @@
+## Which versions of elasticsearch are supported?
+
+Elasticvue supports the following versions of elasticsearch:
+
+* `7.x`
+* `8.x` see [Elasticsearch 8](https://github.com/cars10/elasticvue/wiki/Elasticsearch-8)
+
+It also provides limited support for the following, outdated versions:
+
+* `5.6`
+* `6.8`
+
+In these versions you cannot use the utility "Create twitter index and add 100 tweets" that can be used to create test data. Apart from that, most things should just work.
+
 ## Which languages are supported in elasticvue?
 
 * English

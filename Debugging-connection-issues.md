@@ -42,11 +42,9 @@ Try to open the url of your cluster in the browser. Literally open it as a web p
 The following things could happen now:
 
 1. Security warning
-
 If your browser does not trust the SSL certificate that your cluster uses you will not be able to connect. Please visit [Access clusters using SSL](https://github.com/cars10/elasticvue/wiki/Access-clusters-using-SSL) to trust the certificate.
 
 2. Login prompt
-
 If you see a login prompt simply enter the credentials of your elasticsearch user. So for example username `elastic` and the related password.
 
 If you got past the security warning & login (or if you didn't even get them) you should see the same json response that you got with curl, for example:

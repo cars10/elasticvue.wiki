@@ -38,7 +38,7 @@ Proceed to the next step if you see a response similar to this one:
 
 ## 2. Check if you can connect to your cluster in the browser
 
-Try to open the url of your cluster in the browser. Literally open it as a web page, e.g. [https://localhost:9200](https://localhost:9200)
+Try to open the url of your cluster in the browser. Literally open it as a web page, e.g. [https://localhost:9200](https://localhost:9200).
 The following things could happen now:
 
 1. Security warning. If your browser does not trust the SSL certificate that your cluster uses you will not be able to connect. Please visit [Access clusters using SSL](https://github.com/cars10/elasticvue/wiki/Access-clusters-using-SSL) to trust the certificate.

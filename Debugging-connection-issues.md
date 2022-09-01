@@ -53,3 +53,9 @@ If you got past the security warning & login (or if you didn't even get them) yo
 
 ![image](https://user-images.githubusercontent.com/4118628/187981956-a3a58335-45ef-46d1-99e2-3fb38a58594f.png)
 
+## 3. Try to connect in elasticvue
+
+If you can access your cluster in the browser then you can access the cluster in elasticvue. If you still have issues please double-check that you have used the correct url (also make sure to use `http` or `https` appropriately) and double-check the used credentials.
+
+And if you *still* have issues you can also try the desktop version of elasticvue or open an issue here to discuss your problem. Please include screenshots of the curl output / browser console when possible.
+

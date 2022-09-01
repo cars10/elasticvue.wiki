@@ -50,5 +50,6 @@ If your browser does not trust the SSL certificate that your cluster uses you wi
 If you see a login prompt simply enter the credentials of your elasticsearch user. So for example username `elastic` and the related password.
 
 If you got past the security warning & login (or if you didn't even get them) you should see the same json response that you got with curl, for example:
+
 ![image](https://user-images.githubusercontent.com/4118628/187981956-a3a58335-45ef-46d1-99e2-3fb38a58594f.png)
 

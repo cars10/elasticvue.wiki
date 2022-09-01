@@ -36,7 +36,19 @@ Proceed to the next step if you see a response similar to this one:
 }
 ```
 
-## 2. Check if you can connect to your cluster in the browser
+## 2. Check the configuration of your cluster
+
+You can skip this step if you use elasticvue as a browser extension of the desktop version. If you use the web version, the docker version or any other self-hosted style then you *have* to configure your cluster.
+
+```yaml
+http.cors.enabled: true
+http.cors.allow-origin: /.*/
+
+# and if your cluster is password protected you also have to add:
+http.cors.allow-headers: X-Requested-With,Content-Type,Content-Length,Authorization
+```
+
+## 3. Check if you can connect to your cluster in the browser
 
 Try to open the url of your cluster in the browser. Literally open it as a web page, e.g. [https://localhost:9200](https://localhost:9200).
 The following things could happen now:
@@ -49,7 +61,7 @@ If you got past the security warning & login (or if you didn't even get them) yo
 
 ![image](https://user-images.githubusercontent.com/4118628/187981956-a3a58335-45ef-46d1-99e2-3fb38a58594f.png)
 
-## 3. Try to connect in elasticvue
+## 4. Try to connect in elasticvue
 
 If you can access your cluster in the browser then you can access the cluster in elasticvue. If you still have issues please double-check that you have used the correct url (also make sure to use `http` or `https` appropriately) and double-check the used credentials.
 

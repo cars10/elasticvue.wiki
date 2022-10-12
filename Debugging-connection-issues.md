@@ -38,7 +38,9 @@ Proceed to the next step if you see a response similar to this one:
 
 ## 2. Check the configuration of your cluster
 
-You can skip this step if you use elasticvue as a browser extension or the desktop version. If you use the web version, the docker version or any other self-hosted style then you *have* to configure your cluster.
+You can skip this step if you use elasticvue as a browser extension or the desktop version. If you use the web version, the docker version or any other self-hosted style then you **have to configure your cluster**.
+
+`config/elasticsearch.yml`:
 
 ```yaml
 http.cors.enabled: true

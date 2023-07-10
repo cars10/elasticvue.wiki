@@ -16,12 +16,11 @@ Then you can build your preferred version of elasticvue.
 To build the browser extensions for chrome/edge (2020) you have to run:
 
 ```bash
-yarn build_browser_extensions
+make build_browser_extensions
 ```
 
-This will create create a zip file in `./artifacts`, for example `elasticvue-0.30.1-chrome.zip`. You can directly install this file in chrome/edge (2020).
+This will create zip files in `./artifacts`, for example `elasticvue-0.30.1-chrome.zip`.
 
-If you need the firefox extension you have to install [web-ext](https://extensionworkshop.com/documentation/develop/getting-started-with-web-ext) before running the above task. If `web-ext` is installed it will also create a file called `elasticvue-0.30.1.zip` that you can install in firefox. 
 
 ## Docker image
 

@@ -53,7 +53,7 @@ docker run -it --rm --privileged tonistiigi/binfmt --install all
 4. Build (make sure to use the `Dockerfile_multiarch` dockerfile for improved build times)
 
 ```bash
-docker buildx build --platform linux/amd64,linux/arm64,linux/arm/v7 -t elasticvue -f Dockerfile_multiarch .
+make build_docker_nginx_multiarch
 ```
 
 ## Web version (for self hosting)

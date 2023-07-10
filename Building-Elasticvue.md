@@ -5,9 +5,6 @@ If you want to build elasticvue you have to setup the repository:
 git clone https://github.com/cars10/elasticvue.git
 cd elasticvue
 
-# checkout branch
-git checkout master # or develop
-
 # install dependencies
 yarn install
 ```

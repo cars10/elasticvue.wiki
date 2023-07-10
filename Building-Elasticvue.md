@@ -27,11 +27,8 @@ This will create zip files in `./artifacts`, for example `elasticvue-0.30.1-chro
 You can directly use the included `Dockerfile` to build the docker image:
 
 ```bash
-# building
-docker build -t elasticvue .
-
-# running
-docker run -p 8080:8080 elasticvue
+make build_docker_nginx
+make run_docker_nginx
 ```
 
 ### Cross compile docker multiarch image

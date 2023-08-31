@@ -19,7 +19,7 @@ To build the browser extensions for chrome/edge (2020) you have to run:
 make build_browser_extensions
 ```
 
-This will create zip files in `./artifacts`, for example `elasticvue-0.30.1-chrome.zip`.
+This will create zip files in `./artifacts`, for example `elasticvue-1.0.0-chrome.zip`.
 
 
 ## Docker image

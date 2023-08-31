@@ -1,6 +1,6 @@
 ## Which versions of elasticsearch are supported?
 
-Elasticvue has full support for elasticsearch versions `8.x`, `7.x` and `6.8`.
+Elasticvue has full support for elasticsearch versions `8.x`, `7.x` and `6.8`. Older versions of elasticvue should work, but you might encounter small bugs or limited features.
 
 ## Which languages are supported in elasticvue?
 

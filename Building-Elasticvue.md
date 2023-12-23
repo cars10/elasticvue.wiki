@@ -70,4 +70,6 @@ Elasticvue uses [tauri](https://tauri.studio/) to create the desktop application
 
 1. [Install rust](https://rustup.rs/)
 2. [Setup tauri](https://tauri.studio/v1/guides/getting-started/prerequisites) (install the npm tauri cli)
-2. Build for prod `make build_tauri`
+3. Build for prod `make build_tauri`
+
+Find the build artifacts in `src-tauri/target/release/bundle`

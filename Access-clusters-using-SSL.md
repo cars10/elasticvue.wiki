@@ -1,7 +1,6 @@
 **It is completely possible to use elasticvue with a cluster that uses SSL, as long as your browser trusts your certificate.**
 
-**BETA**: You can use elasticvue desktop to bypass certificate restrictions: <https://github.com/cars10/elasticvue/releases>  
-
+The easiest solution is to use elasticvue desktop, this will automatically bypass certificate restrictions. [Download](https://github.com/cars10/elasticvue/releases)
 
 If you dont use elasticvue desktop you have multiple options:
 

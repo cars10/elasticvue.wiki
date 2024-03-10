@@ -64,7 +64,7 @@ You can check the `Dockerfile` to see how you can host elasticvue. But to build 
 yarn build
 ```
 
-## Desktop app (beta)
+## Desktop app
 
 Elasticvue uses [tauri](https://tauri.studio/) to create the desktop application.
 

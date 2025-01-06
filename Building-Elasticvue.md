@@ -4,16 +4,13 @@ If you want to build elasticvue you have to setup the repository:
 # clone
 git clone https://github.com/cars10/elasticvue.git
 cd elasticvue
-
-# install dependencies
-yarn install
 ```
 
 Then you can build your preferred version of elasticvue.
 
 ## Browser extensions
 
-To build the browser extensions for chrome/edge (2020) you have to run:
+To build the browser extensions for chrome/edge (2020) and firefox you have to run:
 
 ```bash
 make build_browser_extensions
@@ -61,6 +58,7 @@ make build_docker_nginx_multiarch
 You can check the `Dockerfile` to see how you can host elasticvue. But to build the `dist` folder simply run:
 
 ```bash
+yarn install
 yarn build
 ```
 
@@ -69,7 +67,7 @@ yarn build
 Elasticvue uses [tauri](https://tauri.studio/) to create the desktop application.
 
 1. [Install rust](https://rustup.rs/)
-2. [Setup tauri](https://tauri.studio/v1/guides/getting-started/prerequisites) (install the npm tauri cli)
+2. [Setup tauri](https://tauri.app/start/prerequisites/) (install the npm tauri cli)
 3. Build for prod `make build_tauri`
 
 Find the build artifacts in `src-tauri/target/release/bundle`

@@ -6,6 +6,7 @@ Elasticvue always has full support for the two latest major versions of elastics
 
 * English
 * Chinese
+* French
 
 ## How to access a cluster that uses SSL?
 [Wiki: Access clusters using SSL](https://github.com/cars10/elasticvue/wiki/Access-clusters-using-SSL)

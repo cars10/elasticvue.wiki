@@ -41,8 +41,3 @@ simprox -h 127.0.0.1:7000 -t https://your.cluster.com --skip-ssl-verify
 ```
 
 Then connect to `http://localhost:7000` (**http, not https!**) in elasticvue. You still have to set username/password in elasticvue if your cluster uses authorization.
-
-
-
-***
-I know that this is not very convenient, but sadly these are the only options (that i am aware of). Because elasticvue runs completely in the browser it has to rely on the browser trusting the certificate. If the browser does not trust it then i cannot bypass that.

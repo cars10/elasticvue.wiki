@@ -1,43 +1,49 @@
-**It is completely possible to use elasticvue with a cluster that uses SSL, as long as your browser trusts your certificate.**
+Elasticvue supports clusters using SSL, provided your browser trusts the SSL certificate. Here's how to configure your setup:
 
-The easiest solution is to use elasticvue desktop, this will automatically bypass certificate restrictions. [Download](https://github.com/cars10/elasticvue/releases)
+## Recommended Solution: elasticvue desktop
 
-If you dont use elasticvue desktop you have multiple options:
-
-To test if your browser accepts the certificate simply open the url to your cluster in your browser. If you see a certificate warning you will not be able to connect in elasticvue. Chose one of the following options to fix this:
-
-
-## Option 1 - Trusted certificate authority
-
-Use a trusted certificate authority (like letsencrypt) to generate certificates for your cluster. This way your browser will accept the certificate automatically. This is mostly suited for production environments.
-
-## Option 2 - Manually import the CA into your certificate store
-
-Manually import the servers CA to your browsers certificate store. The workflow might be different per browser or operating system, but for linux you can do the following:
-
-Chrome: Settings / Security and Privacy / Security / Manage certificates / Authorities Tab / Import / Select your CA / Check "Trust this CA to identify websites."    
-Firefox: Settings / Privacy & Security / Certificates / View Certificates... / Authorities Tab / Import... / Select your CA / Check "Trust this CA to identify websites."
-
-For **elasticsearch 8** import the file `elasticsearch/config/certs/http_ca.crt`
-
-## Option 3 - Temporarily accepting the certificate
-
-1. When you try to connect your (untrusted) SSL cluster in elasticvue it will show a red error message. This message includes a link to your cluster.
-2. Click on that link (or open the URL to your cluster manually in your browser)
-3. Your browser will warn you about your untrusted certificate. Trust the certificate (you may have to accept some warnings)
-4. Go back to elasticvue and test the connection again. You should be able to connect. 
+The simplest approach is to use Elasticvue desktop, which automatically bypasses certificate restrictions.  
+[Download](https://github.com/cars10/elasticvue/releases)
 
 
-The drawback of this solution is that you might have to do that every time you reopen your browser. Trusting an untrusted certificate is usually only saved temporarily.
+## Elasticvue for your browser
+If you're not using elasticvue desktop, you need to ensure your browser accepts your cluster's SSL certificate. To test this:
+
+1. Open your cluster's URL in your browser.
+2. If you see a certificate warning, your browser doesn't trust the certificate, and elasticvue won't connect. Choose one of the following solutions:
+
+### Option 1: Use a Trusted Certificate Authority
+
+Use a trusted certificate authority (e.g., Let’s Encrypt) to generate certificates for your cluster.
+This ensures automatic certificate acceptance by your browser. Ideal for production environments.
+
+### Option 2: Manually Import the Certificate Authority (CA)
+
+Manually add your cluster’s CA to your browser’s certificate store. Steps vary by browser and OS. Here’s how to do it on Linux:
+
+* Chrome: `Settings → Security and Privacy → Security → Manage certificates → Authorities Tab → Import → Select your CA → Check "Trust this CA to identify websites."`    
+* Firefox: `Settings → Privacy & Security → Certificates → View Certificates... → Authorities Tab → Import... → Select your CA → Check "Trust this CA to identify websites."`
+
+For Elasticsearch 8, import the file located at: `elasticsearch/config/certs/http_ca.crt`
+
+### Option 3: Temporarily Accept the Certificate
+
+1. When elasticvue displays an error message about the untrusted certificate, click the link to your cluster (or open the URL manually in your browser).
+2. Your browser will warn you about the untrusted certificate. Accept the warning and trust the certificate.
+3. Return to elasticvue and test the connection again. It should now work.
+
+**Drawback:**
+Trust a certificate this way is only temporary, and you may need to repeat these steps every time you restart your browser.
+
+### Option 4: Use a Proxy Server
+
+Set up a local proxy server, such as [simprox](https://github.com/cars10/simprox), to bypass browser restrictions. Here's how:
 
 
-## Option 4 - Proxy server
-
-Use a local proxy server like [simprox](https://github.com/cars10/simprox) to bypass browser restrictions:
-Start the proxy:
-
+1. Start the proxy server: 
 ```bash
 simprox -h 127.0.0.1:7000 -t https://your.cluster.com --skip-ssl-verify
 ```
+2. Connect to `http://localhost:7000` (use **http**, not **https**) in elasticvue. If your cluster uses authentication, enter your username/password in elasticvue.
 
-Then connect to `http://localhost:7000` (**http, not https!**) in elasticvue. You still have to set username/password in elasticvue if your cluster uses authorization.
+By following these steps, you can securely connect elasticvue to an SSL-enabled cluster, regardless of your setup.

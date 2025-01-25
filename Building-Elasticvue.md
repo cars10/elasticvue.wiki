@@ -1,7 +1,6 @@
 If you want to build elasticvue you have to setup the repository:
 
 ```bash
-# clone
 git clone https://github.com/cars10/elasticvue.git
 cd elasticvue
 ```

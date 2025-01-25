@@ -63,6 +63,12 @@ yarn build
 
 ## Desktop app
 
+### Docker
+You can run `make build_docker_tauri` to build the tauri desktop app inside a docker image. 
+
+Find the build artifacts in `src-tauri/target/release/bundle`
+
+### Native
 Elasticvue uses [tauri](https://tauri.studio/) to create the desktop application.
 
 1. [Install rust](https://rustup.rs/)
@@ -70,3 +76,5 @@ Elasticvue uses [tauri](https://tauri.studio/) to create the desktop application
 3. Build for prod `make build_tauri`
 
 Find the build artifacts in `src-tauri/target/release/bundle`
+
+

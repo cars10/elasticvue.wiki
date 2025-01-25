@@ -9,7 +9,7 @@ Then you can build your preferred version of elasticvue.
 
 ## Browser extensions
 
-To build the browser extensions for chrome/edge (2020) and firefox you have to run:
+To build the browser extensions for chrome, edge and firefox you have to run:
 
 ```bash
 make build_browser_extensions

@@ -64,7 +64,7 @@ yarn build
 ## Desktop app
 
 ### Docker
-You can use this command to build the tauri desktop app inside a docker image:
+You can use this command to build the tauri desktop app for linux inside a docker image:
 
 ```bash
 make build_docker_tauri

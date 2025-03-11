@@ -1,6 +1,6 @@
 Elasticvue supports clusters using SSL, provided your browser trusts the SSL certificate. Here's how to configure your setup:
 
-## Recommended Solution: elasticvue desktop
+## Recommended solution: elasticvue desktop
 
 The simplest approach is to use Elasticvue desktop, which automatically bypasses certificate restrictions.  
 [Download](https://github.com/cars10/elasticvue/releases)

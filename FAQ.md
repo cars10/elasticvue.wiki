@@ -19,4 +19,26 @@ Older versions of elasticsearch also work, but because of missing APIs not all f
 
 ## Is there a read-only mode?
 
-No. Login with a user that only has `read` rights, for example by using the built-in `viewer` role. [Docs](https://www.elastic.co/guide/en/elasticsearch/reference/current/built-in-roles.html)
+No. Users will always be able to change things by using the REST API.
+
+Login with a user with reduced privileges, e.g. by using a role like this:
+
+```
+{
+  "cluster": [
+    "monitor"
+  ],
+  "indices": [
+    {
+      "names": [
+        "*"
+      ],
+      "privileges": [
+        "monitor",
+        "read",
+        "view_index_metadata"
+      ]
+    }
+  ]
+}
+```

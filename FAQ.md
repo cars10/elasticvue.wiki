@@ -8,7 +8,9 @@ Older versions of elasticsearch also work, but because of missing APIs not all f
 * English
 * Chinese
 * French
+* Italian
 * Russian
+* Japanese
 
 ## How to access a cluster that uses SSL?
 [Wiki: Access clusters using SSL](https://github.com/cars10/elasticvue/wiki/Access-clusters-using-SSL)

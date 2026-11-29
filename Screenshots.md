@@ -1,1 +1,0 @@
-See [Features](https://elasticvue.com/features) on elasticvue.com
